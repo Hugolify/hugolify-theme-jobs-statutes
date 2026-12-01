@@ -14,6 +14,8 @@ imports:
   - path: github.com/hugolify/hugolify-theme/v2 # required
 ```
 
+It needs `hugolify-theme` v2.83.0 or later, which reads the title of a status from its team page, and `hugolify-theme-jobs` v2.8.0 or later, which shows the filter.
+
 ## Documentation
 
 https://www.hugolify.io/docs/
