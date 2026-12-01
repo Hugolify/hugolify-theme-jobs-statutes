@@ -1,0 +1,12 @@
+/* css/modules/jobs-statutes.css: entry point of hugolify-theme-jobs-statutes */
+
+/* Tokens */
+@import '../tokens/jobs-statutes.css';
+
+/* Components */
+@import '../components/jobs-status.css';
+@import '../components/jobs-statutes.css';
+
+/* Pages */
+@import '../pages/jobs-status.css';
+@import '../pages/jobs-statutes.css';

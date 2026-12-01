@@ -1,0 +1,11 @@
+/* components/jobs-status.css */
+/*
+ * Usage: <article class="item jobs_status">
+ */
+@layer components {
+  .jobs_status {
+    .btn {
+      display: none;
+    }
+  }
+}
